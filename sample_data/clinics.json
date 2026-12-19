@@ -1,0 +1,32 @@
+[
+  {
+    "name": "City Primary Health Center",
+    "type": "Public Clinic",
+    "area": "Central District",
+    "hours": "8:00 AM - 4:00 PM"
+  },
+  {
+    "name": "Jan Aushadhi / Community Pharmacy",
+    "type": "24/7 Pharmacy",
+    "area": "Main Road",
+    "hours": "Open 24 Hours"
+  },
+  {
+    "name": "Sunrise Community Clinic",
+    "type": "Community Health Center",
+    "area": "North Avenue",
+    "hours": "9:00 AM - 8:00 PM"
+  },
+  {
+    "name": "Government District Hospital OPD",
+    "type": "Public Clinic",
+    "area": "Station Road",
+    "hours": "9:00 AM - 1:00 PM"
+  },
+  {
+    "name": "CarePlus Night Pharmacy",
+    "type": "24/7 Pharmacy",
+    "area": "Market Square",
+    "hours": "Open 24 Hours"
+  }
+]
