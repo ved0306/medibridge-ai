@@ -75,6 +75,7 @@ medibridge-ai/
    GEMINI_API_KEY = "your_google_ai_studio_api_key_here"
    ```
 5. Click **Deploy**.
+6. Link : https://medibridge-ai-web.streamlit.app
 
 ## Tech Stack
 * **Frontend & UI:** Streamlit + Custom CSS
